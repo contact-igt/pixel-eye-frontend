@@ -27,9 +27,9 @@ export const serviceOptions = [
 
 export const HomeData = {
   bannerData: {
-    title: "Welcome to Pixel Eye Hospital",
+    title: "Pixel Eye Hospital: Eye Surgery, Cataract, LASIK, Squint",
     subtitle:
-      "Join thousands who’ve restored their sight with Pixel Eye Hospital’s expert Doctors and Surgeons",
+      "Best eye hospital near you, with expert eye doctors and surgeons. Book your appointment today.",
     branch: "Now with 2 Branches- Kukatpally & Sanath Nagar",
     stat1value: "30",
     stat1label: "Years of Experience",
